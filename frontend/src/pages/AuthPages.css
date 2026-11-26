@@ -1,0 +1,164 @@
+.auth-page {
+  position: relative;
+  min-height: calc(100vh - 64px);
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 16px;
+  overflow: hidden;
+}
+
+.auth-bg-stage {
+  position: absolute;
+  inset: 0;
+  max-width: 1120px;
+  margin: 0 auto;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.auth-bg-turtle {
+  position: absolute;
+  left: 3%;
+  top: 4%;
+  width: 310px;
+  height: auto;
+  object-fit: contain;
+  z-index: 0;
+  mix-blend-mode: multiply;
+}
+
+.auth-bg-sketch {
+  position: absolute;
+  left: 2%;
+  bottom: -24px;
+  width: 380px;
+  height: auto;
+  object-fit: contain;
+  z-index: 1;
+}
+
+.auth-bg-selfie {
+  position: absolute;
+  right: -30px;
+  top: 6%;
+  width: 390px;
+  height: auto;
+  object-fit: contain;
+  transform: scaleX(-1);
+  z-index: 1;
+}
+
+.auth-card {
+  position: relative;
+  z-index: 5;
+  width: 390px;
+  max-width: 100%;
+  background-color: #2248e8;
+  border-radius: 16px;
+  padding: 40px 36px 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+}
+
+.title-wrapper {
+  color: #ffffff;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.25;
+  margin-bottom: 28px;
+}
+
+.inputs-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.button-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-submit-btn {
+  width: 60%;
+  min-width: 160px;
+  height: 48px;
+  border: none;
+  border-radius: 10px;
+  background-color: #322e33;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.auth-submit-btn:hover {
+  opacity: 0.92;
+}
+
+.auth-submit-btn:active {
+  transform: scale(0.98);
+}
+
+.auth-links {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.auth-link-btn {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.auth-link-text {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .auth-bg-turtle {
+    width: 130px;
+    left: 2%;
+    top: 4%;
+    opacity: 0.35;
+  }
+
+  .auth-bg-sketch {
+    width: 160px;
+    left: 0;
+    opacity: 0.35;
+  }
+
+  .auth-bg-selfie {
+    width: 160px;
+    right: -20px;
+    opacity: 0.35;
+  }
+
+  .auth-card {
+    padding: 32px 24px 28px;
+  }
+}

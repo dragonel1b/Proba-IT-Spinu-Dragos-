@@ -1,0 +1,36 @@
+.input-field-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.75);
+  padding: 8px 4px;
+  transition: border-color 0.2s;
+}
+
+.input-field-wrapper:focus-within {
+  border-bottom-color: #ffffff;
+}
+
+.input-field-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: brightness(0) invert(1);
+}
+
+.input-field {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.input-field::placeholder {
+  color: rgba(255, 255, 255, 0.75);
+}

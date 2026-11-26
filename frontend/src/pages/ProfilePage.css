@@ -1,0 +1,387 @@
+.profile-card {
+  position: relative;
+  z-index: 5;
+  width: 820px;
+  max-width: 100%;
+  background-color: #2248e8;
+  border-radius: 16px;
+  padding: 28px 36px 36px;
+  color: #ffffff;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-bottom: 20px;
+}
+
+.profile-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background-color: #d9d9d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile-username {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.profile-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.profile-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #4b4a4e;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+  transition: opacity 0.2s;
+}
+
+.profile-pill-btn:hover {
+  opacity: 0.9;
+}
+
+.profile-divider {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.45);
+  margin-bottom: 16px;
+}
+
+.profile-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.profile-section-title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.profile-vlogs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px 28px;
+}
+
+.profile-vlog-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-vlog-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: #d9d9d9;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.profile-vlog-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.profile-vlog-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profile-vlog-menu {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.profile-vlog-views {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 9px;
+  opacity: 0.9;
+  margin-top: 2px;
+}
+
+/* Create Post Modal Card */
+.create-vlog-card {
+  position: relative;
+  z-index: 5;
+  width: 680px;
+  max-width: 100%;
+  min-height: 360px;
+  background-color: #2248e8;
+  border-radius: 16px;
+  padding: 22px;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 28px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.24);
+}
+
+.create-vlog-dropzone {
+  background-color: #365cf5;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.08), 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.upload-video-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.upload-video-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.create-vlog-form {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px 12px 16px 0;
+}
+
+.create-vlog-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: transparent;
+  border: none;
+  color: #111827;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.create-vlog-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 12px;
+}
+
+.create-vlog-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.75);
+  padding: 8px 2px;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  outline: none;
+}
+
+.create-vlog-input::placeholder {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.post-vlog-btn {
+  align-self: center;
+  width: 72%;
+  height: 44px;
+  margin-top: 24px;
+  border: none;
+  border-radius: 10px;
+  background-color: #322e33;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.post-vlog-btn:hover {
+  opacity: 0.92;
+}
+
+/* 3-dots Vlog Info & Delete Popup */
+.profile-popup-backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.25);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 20;
+}
+
+.profile-vlog-popup {
+  position: relative;
+  width: 660px;
+  max-width: 100%;
+  background-color: #2248e8;
+  border-radius: 16px;
+  padding: 24px 28px 22px;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
+}
+
+.profile-popup-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  color: #111827;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.profile-popup-body {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.profile-popup-preview {
+  aspect-ratio: 16 / 10;
+  background-color: #365cf5;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.profile-popup-details {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 12px;
+}
+
+.profile-popup-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.7);
+  padding-bottom: 6px;
+  font-size: 13px;
+}
+
+.profile-popup-label {
+  color: rgba(255, 255, 255, 0.9);
+  white-space: nowrap;
+}
+
+.profile-popup-value {
+  font-weight: 700;
+  color: #ffffff;
+  word-break: break-word;
+}
+
+.profile-popup-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.delete-video-btn {
+  background-color: #322e33;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 44px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+}
+
+.delete-video-btn:hover {
+  opacity: 0.92;
+}
+
+@media (max-width: 768px) {
+  .profile-popup-body {
+    grid-template-columns: 1fr;
+  }
+  .profile-card {
+    padding: 20px 18px 24px;
+  }
+
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-meta {
+    justify-content: center;
+  }
+
+  .profile-vlogs-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .create-vlog-card {
+    grid-template-columns: 1fr;
+  }
+
+  .create-vlog-dropzone {
+    min-height: 160px;
+  }
+}

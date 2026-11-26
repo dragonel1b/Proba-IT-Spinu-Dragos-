@@ -1,0 +1,274 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 64px);
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  max-width: 1120px;
+  margin: 16px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 56px 135px;
+  min-height: 500px;
+  overflow: hidden;
+}
+
+.vf-corner {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border-color: rgba(0, 0, 0, 0.35);
+  border-style: solid;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.vf-tl {
+  top: 0;
+  left: 12px;
+  border-width: 1.5px 0 0 1.5px;
+  border-top-left-radius: 12px;
+}
+
+.vf-tr {
+  top: 0;
+  right: 12px;
+  border-width: 1.5px 1.5px 0 0;
+  border-top-right-radius: 12px;
+}
+
+.vf-bl {
+  bottom: 10px;
+  left: 12px;
+  border-width: 0 0 1.5px 1.5px;
+  border-bottom-left-radius: 12px;
+}
+
+.vf-br {
+  bottom: 10px;
+  right: 12px;
+  border-width: 0 1.5px 1.5px 0;
+  border-bottom-right-radius: 12px;
+}
+
+.hero-decor-left {
+  position: absolute;
+  left: 56px;
+  top: 28px;
+  z-index: 0;
+}
+
+.hero-turtle {
+  width: 245px;
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.hero-center {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  z-index: 2;
+  margin-top: -20px;
+}
+
+.hero-it-logo {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+}
+
+.hero-vlogs-logo {
+  width: 260px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.hero-decor-right {
+  position: absolute;
+  right: -12px;
+  top: 24px;
+  z-index: 1;
+}
+
+.hero-selfie {
+  width: 340px;
+  height: auto;
+  object-fit: contain;
+  transform: scaleX(-1);
+}
+
+.hero-sketch-chars {
+  position: absolute;
+  left: 48px;
+  bottom: -26px;
+  width: 300px;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.welcome-banner {
+  width: 100%;
+  background-color: #2248e8;
+  color: #ffffff;
+  text-align: center;
+  padding: 22px 24px;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.4;
+  z-index: 3;
+}
+
+.lower-section {
+  position: relative;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  flex: 1;
+  min-height: 380px;
+  overflow: hidden;
+}
+
+.lower-decor-left {
+  position: absolute;
+  left: 72px;
+  top: 20px;
+  z-index: 1;
+}
+
+.lower-selfie {
+  width: 310px;
+  height: auto;
+  object-fit: contain;
+}
+
+.lower-decor-right {
+  position: absolute;
+  right: 220px;
+  top: 42px;
+  z-index: 0;
+}
+
+.lower-turtle {
+  width: 245px;
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.lower-sketch-chars {
+  position: absolute;
+  right: -20px;
+  bottom: -20px;
+  width: 200px;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 1;
+  transform: rotate(-8deg);
+}
+
+.home-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px 24px 28px;
+  background-color: #ffffff;
+  z-index: 3;
+}
+
+.social-icons {
+  height: 30px;
+  width: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 20px 12px 80px;
+    min-height: 310px;
+    margin: 8px auto 0;
+  }
+
+  .hero-decor-left {
+    left: 12px;
+    top: 16px;
+  }
+
+  .hero-turtle {
+    width: 105px;
+  }
+
+  .hero-center {
+    margin-top: 0;
+  }
+
+  .hero-it-logo {
+    width: 72px;
+  }
+
+  .hero-vlogs-logo {
+    width: 140px;
+  }
+
+  .hero-decor-right {
+    right: -18px;
+    top: 24px;
+  }
+
+  .hero-selfie {
+    width: 155px;
+  }
+
+  .hero-sketch-chars {
+    left: 12px;
+    width: 155px;
+    bottom: -14px;
+  }
+
+  .welcome-banner {
+    font-size: 16px;
+    padding: 16px;
+  }
+
+  .lower-section {
+    min-height: 240px;
+  }
+
+  .lower-decor-left {
+    left: 12px;
+    top: 16px;
+  }
+
+  .lower-selfie {
+    width: 150px;
+  }
+
+  .lower-decor-right {
+    right: 60px;
+    top: 28px;
+  }
+
+  .lower-turtle {
+    width: 125px;
+  }
+
+  .lower-sketch-chars {
+    width: 110px;
+    right: -10px;
+    bottom: -10px;
+  }
+}
