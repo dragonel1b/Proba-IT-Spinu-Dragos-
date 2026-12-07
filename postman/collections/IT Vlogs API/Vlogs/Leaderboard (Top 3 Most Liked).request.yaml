@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/api/vlogs/leaderboard?limit=3"
+method: GET
+order: 3000

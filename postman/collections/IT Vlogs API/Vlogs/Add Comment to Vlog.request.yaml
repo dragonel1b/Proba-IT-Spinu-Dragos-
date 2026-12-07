@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{baseUrl}}/api/vlogs/{{vlogId}}/comments"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "text": "Super tare vlogul!"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 7000

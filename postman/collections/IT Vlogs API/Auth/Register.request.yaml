@@ -1,0 +1,22 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/register"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "fullName": "Ion Popescu",
+      "telephone": "0711223344",
+      "email": "ion@it.ro",
+      "password": "parola123",
+      "confirmPassword": "parola123"
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      const res = pm.response.json();
+      if (res.token) pm.collectionVariables.set('token', res.token);
+    language: text/javascript
+order: 1000

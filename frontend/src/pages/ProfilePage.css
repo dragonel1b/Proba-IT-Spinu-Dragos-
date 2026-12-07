@@ -146,7 +146,6 @@
   margin-top: 2px;
 }
 
-/* Create Post Modal Card */
 .create-vlog-card {
   position: relative;
   z-index: 5;
@@ -253,7 +252,6 @@
   opacity: 0.92;
 }
 
-/* 3-dots Vlog Info & Delete Popup */
 .profile-popup-backdrop {
   position: absolute;
   inset: 0;

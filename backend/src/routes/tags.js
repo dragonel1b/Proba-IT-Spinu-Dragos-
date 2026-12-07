@@ -1,22 +1,22 @@
 import express from 'express';
-import { db } from '../db.js';
+import { Tag } from '../models.js';
 
 const router = express.Router();
 
-// GET /api/tags?search=...
-router.get('/', (req, res) => {
-  const search = (req.query.search || '').trim().toLowerCase();
+router.get('/', async (req, res, next) => {
+  try {
+    const search = (req.query.search || '').trim();
+    const filter = search
+      ? { name: new RegExp(search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i') }
+      : {};
 
-  let tags;
-  if (search) {
-    tags = db
-      .prepare('SELECT id, name FROM tags WHERE LOWER(name) LIKE ? ORDER BY name ASC')
-      .all(`%${search}%`);
-  } else {
-    tags = db.prepare('SELECT id, name FROM tags ORDER BY name ASC').all();
+    const tags = await Tag.find(filter).sort({ name: 1 });
+    return res.json({
+      tags: tags.map((t) => ({ id: t._id.toString(), name: t.name })),
+    });
+  } catch (err) {
+    next(err);
   }
-
-  return res.json({ tags });
 });
 
 export default router;

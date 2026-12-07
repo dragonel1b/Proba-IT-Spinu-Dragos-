@@ -1,0 +1,24 @@
+$kind: http-request
+url: "{{baseUrl}}/api/vlogs"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "Vlog IT Postman",
+      "description": "Test creat din Postman",
+      "tags": "IT, Workshop"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      const res = pm.response.json();
+      if (res.vlog && res.vlog.id) pm.collectionVariables.set('vlogId', res.vlog.id);
+    language: text/javascript
+order: 4000

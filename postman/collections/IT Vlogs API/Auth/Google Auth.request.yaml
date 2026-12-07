@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/auth/google"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "email": "googleuser@gmail.com",
+      "name": "Google User",
+      "googleId": "google-uid-123"
+    }
+order: 5000

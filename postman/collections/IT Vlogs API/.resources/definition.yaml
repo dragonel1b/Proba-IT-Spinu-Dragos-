@@ -1,0 +1,6 @@
+$kind: collection
+description: Backend API collection for IT Vlogs (MongoDB Atlas + Express)
+variables:
+  baseUrl: http://localhost:6969
+  token: ""
+  vlogId: ""
